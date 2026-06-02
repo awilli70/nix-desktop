@@ -13,9 +13,14 @@
     lsd
     neovim
     lazygit
+    btop
 
     # fonts
     meslo-lgs-nf
+
+    # graphical apps
+    gnome-tweaks
+    gnome-browser-connector
   ];
 
   programs.git = {
