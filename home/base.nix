@@ -12,6 +12,7 @@
     fzf
     lsd
     neovim
+    lazygit
 
     # fonts
     meslo-lgs-nf
