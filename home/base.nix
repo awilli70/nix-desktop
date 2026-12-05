@@ -14,6 +14,7 @@
     neovim
     lazygit
     btop
+    ripgrep
 
     # fonts
     meslo-lgs-nf
