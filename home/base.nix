@@ -22,6 +22,7 @@
     # graphical apps
     gnome-tweaks
     gnome-browser-connector
+    lutris
   ];
 
   programs.git = {
